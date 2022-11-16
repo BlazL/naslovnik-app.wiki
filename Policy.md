@@ -9,7 +9,7 @@ settings of any browser.
 
 Blaž Lapanja, Idrijske Krnice 27, SI-5281 Spodnja Idrija
 
-**Owner contact email:** naslovnik [at] rkc.si
+**Owner contact email:** enaslovnik [at] rkc.si
 
 **Types of Data collected**
 
